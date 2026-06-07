@@ -1,0 +1,5 @@
+# Dependencias del laboratorio (Tarea 4 - Forward Propagation)
+numpy==2.4.6
+# Para abrir/ejecutar el notebook localmente:
+notebook==7.5.7
+ipykernel==7.2.0
